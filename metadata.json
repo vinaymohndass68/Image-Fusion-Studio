@@ -1,0 +1,7 @@
+{
+  "name": "Image Fusion Studio",
+  "description": "An application to generate a new image from two uploaded images and a text prompt using the Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
